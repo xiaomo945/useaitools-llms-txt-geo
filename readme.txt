@@ -2,7 +2,7 @@
 Contributors: xiaomo945
 Tags: llms.txt, geo, ai-seo, ai-disclosure, robots-txt
 Requires at least: 6.0
-Tested up to: 6.7
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.1.0
 License: GPLv2 or later
@@ -22,7 +22,17 @@ Key Features:
 * Strictly sanitized & escaped with WordPress core APIs (`wp_parse_args`, `esc_url`, `esc_html`, `esc_attr`, `sanitize_textarea_field`)
 * Zero external tracking, telemetry, or forced frontend branding links
 
-Maintained by [UseAITools Studio](https://useaitools.me/tools/) (submit AI tools at [useaitools.me/submit/](https://useaitools.me/submit/)).
+Maintained by [UseAITools Studio](https://useaitools.me/tools/) (companion tools: [EU AI Act Article 50 Inspector](https://useaiimage.com/article-50-ai-provenance/), [EU GPSR Label Generator](https://useaitools.me/tools/eu-gpsr-label-generator/), submit AI tools at [useaitools.me/submit/](https://useaitools.me/submit/)).
+
+== Frequently Asked Questions ==
+
+= Does this plugin make background requests to external servers? =
+
+No. `/llms.txt`, virtual `robots.txt` rules, and the `[ai_disclosure]` shortcode run 100% locally inside WordPress with zero telemetry or hidden outbound HTTP calls. Links on the Settings screen to live GEO or Article 50 auditors only open in a new tab when you manually click them.
+
+= Does it insert branding links on my frontend site? =
+
+Never. `[ai_disclosure]` renders clean, escapable HTML only where you place the shortcode, with zero forced external links.
 
 == Installation ==
 

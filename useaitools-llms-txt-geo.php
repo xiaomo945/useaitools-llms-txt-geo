@@ -392,7 +392,9 @@ function uat_llms_render_settings_page() {
 		<p>
 			<a href="<?php echo esc_url( $audit_link ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Live LLMs.txt Generator & Checker', 'useaitools-llms-txt-geo' ); ?></a>
 			&nbsp;·&nbsp;
-			<a href="https://useaiimage.com/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Free Image C2PA / IPTC Article 50 Inspector', 'useaitools-llms-txt-geo' ); ?></a>
+			<a href="https://useaiimage.com/article-50-ai-provenance/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Free Image C2PA / IPTC Article 50 Inspector', 'useaitools-llms-txt-geo' ); ?></a>
+			&nbsp;·&nbsp;
+			<a href="https://useaitools.me/tools/eu-gpsr-label-generator/" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'EU GPSR Label Generator', 'useaitools-llms-txt-geo' ); ?></a>
 			&nbsp;·&nbsp;
 			<a href="https://kdp-geo-micro-api.f76560453.workers.dev/health" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'GEO Auditor Micro-API Spec', 'useaitools-llms-txt-geo' ); ?></a>
 			&nbsp;·&nbsp;
