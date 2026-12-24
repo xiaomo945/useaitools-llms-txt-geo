@@ -15,3 +15,4 @@ GPL-2.0-or-later
 - **Key Findings**: Across 100 live B2B SaaS and DevTools vendors, 54% expose `mcp.<domain>` yet 72% lack `/.well-known/mcp.json`, 89% lack RFC 9728 OAuth protected-resource metadata, 5 return HTML Soft-404s, and 35% expose `CORS *`.
 - **Full Research Report (UseAITools)**: https://useaitools.me/blog/mcp-server-discovery-oauth-security-audit-2027/
 - **Open Dataset & Charts (Public Gist + 100-Row CSV + 2 SVGs)**: https://gist.github.com/xiaomo945/08291327d6a7202fb6b9ce801681563f
+- **Q1 2027 B2B SaaS Pricing Inflation & AI Credit-Trap Report**: [Full Report](https://useaitools.me/blog/2027-q1-saas-pricing-inflation-ai-credit-trap-report/) | [100-Seat Credit-Trap SVG](https://useaitools.me/assets/q1-2027-100seat-credit-trap.svg)
