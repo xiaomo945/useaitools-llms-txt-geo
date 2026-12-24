@@ -17,3 +17,4 @@ GPL-2.0-or-later
 - **Open Dataset & Charts (Public Gist + 100-Row CSV + 2 SVGs)**: https://gist.github.com/xiaomo945/08291327d6a7202fb6b9ce801681563f
 - **Q1 2027 B2B SaaS Pricing Inflation & AI Credit-Trap Report**: [Full Report](https://useaitools.me/blog/2027-q1-saas-pricing-inflation-ai-credit-trap-report/) | [100-Seat Credit-Trap SVG](https://useaitools.me/assets/q1-2027-100seat-credit-trap.svg)
 - **2027 B2B AI/SaaS Pricing Transparency & Hidden Credit Traps Audit (n = 40)**: 75% gate via AI credits, 60% hide per-credit unit rates, 57.5% charge separate AI add-ons -> [Full Report](https://useaitools.me/blog/ai-saas-pricing-transparency-credit-traps-2027/) | [Open CSV & SVG Gist](https://gist.github.com/xiaomo945/600ac7973b9c182a376c95c5bc74aaca)
+- **Microsoft Copilot Capacity Pack Jan 1, 2027 (+25%) Price-Hike Analysis**: [Full Breakdown](https://useaitools.me/blog/microsoft-copilot-capacity-pack-price-hike-2027/)
