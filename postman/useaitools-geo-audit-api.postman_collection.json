@@ -1,0 +1,90 @@
+{
+  "info": {
+    "_postman_id": "f9e8d7c6-2027-4a22-8c02-useaitoolsme01",
+    "name": "UseAITools.me B2B AI-GEO Audit & Verified Badge API",
+    "description": "Runnable Postman Collection for UseAITools.me B2B AI-Search GEO Audit, /llms.txt discovery, and Streamable-HTTP MCP gateway (api.useaitools.me). Run live browser domain audits at https://useaitools.me/audit/?utm_source=postman and embed verified GEO badges at https://useaitools.me/badges/?utm_source=postman.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET MCP Discovery (/.well-known/mcp.json)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.useaitools.me/.well-known/mcp.json?utm_source=postman",
+          "host": [
+            "api.useaitools.me"
+          ],
+          "path": [
+            ".well-known",
+            "mcp.json"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "postman"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET Agent Documentation (/llms.txt)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.useaitools.me/llms.txt?utm_source=postman",
+          "host": [
+            "api.useaitools.me"
+          ],
+          "path": [
+            "llms.txt"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "postman"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST MCP JSON-RPC (tools/list)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "Accept",
+            "value": "application/json, text/event-stream"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": 1,\n  \"method\": \"tools/list\",\n  \"params\": {}\n}"
+        },
+        "url": {
+          "raw": "https://api.useaitools.me/mcp?utm_source=postman",
+          "host": [
+            "api.useaitools.me"
+          ],
+          "path": [
+            "mcp"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "postman"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
