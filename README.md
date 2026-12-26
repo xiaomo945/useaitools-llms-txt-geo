@@ -35,3 +35,4 @@ GPL-2.0-or-later
 - **Study #19 (`n=200` B2B AI SaaS DNS DMARC/SPF/BIMI/MX Email Auth Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/18f13425db223d0ef8924cd3136c7327)
 - **Live Study #19 Canonical Report (n=200 B2B AI SaaS DMARC/SPF/BIMI/MX Audit)**: [Read Full Report](https://useaitools.me/blog/b2b-ai-saas-dmarc-spf-bimi-spoofing-audit-2027/)
 - **Study #21 (2027 B2B AI SaaS Edge CDN, HTTP/3 & Zstd Performance Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/bc3b73a0be390587c6de59f434396b55)
+- **Live Study #21 Canonical Report (2027 B2B AI SaaS Edge CDN, HTTP/3 & Brotli Benchmark)**: [Read Full Canonical Report](https://useaitools.me/blog/b2b-ai-saas-cdn-http3-brotli-edge-benchmark-2027/)
