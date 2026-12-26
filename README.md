@@ -22,3 +22,7 @@ GPL-2.0-or-later
 - **Microsoft Copilot Capacity Pack Jan 1, 2027 (+25%) Price-Hike Analysis**: [Full Breakdown](https://useaitools.me/blog/microsoft-copilot-capacity-pack-price-hike-2027/)
 - **Live B2B AI Search & GEO Readiness Audit Hub**: [Free Audit Portal](https://useaitools.me/audit/) | [Public Research & Platform Changelog](https://useaitools.me/changelog/)
 - **2027 AI & Dev API Docs Benchmark (n = 100)**: 96% expose `/llms.txt`, 66% support `Accept: text/markdown`, saving 94.7% vs raw HTML median 81,366 tokens -> [Full Benchmark](https://useaitools.me/blog/ai-agent-docs-llms-txt-markdown-benchmark-2027/) | [Open 100-Row CSV & SVG Gist](https://gist.github.com/xiaomo945/f52cbdda2ef6d51c80fb58f07faef6b1)
+
+## 2027 Q1 AI Startup GEO Readiness Benchmark (n=200 Deduplicated AI SaaS)
+- **Full Interactive Report (UseAITools.me)**: [https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/](https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/?utm_source=github&utm_medium=readme&utm_campaign=reportA_geo200)
+- **Open Benchmark Markdown & SVG (GitHub Gist)**: [https://gist.github.com/xiaomo945/fc38f9e5af5e8e0d3aafe925c2c9c8ce](https://gist.github.com/xiaomo945/fc38f9e5af5e8e0d3aafe925c2c9c8ce)
