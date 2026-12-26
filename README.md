@@ -31,3 +31,5 @@ GPL-2.0-or-later
 - **2027 AI Searchbot `robots.txt` Audit (n=300 SaaS · Study #13)**: [Canonical Report](https://useaitools.me/blog/ai-searchbot-robots-txt-blocking-audit-300-saas-2027/) · [MIT Dataset](https://github.com/xiaomo945/ai-searchbot-robots-txt-dataset-2027)
 - **2027 `/.well-known/` Security & A2A Agent Audit (n=200 SaaS · Study #15)**: [Canonical Report](https://useaitools.me/blog/b2b-ai-saas-well-known-security-a2a-agent-audit-2027/) · [MIT Dataset](https://github.com/xiaomo945/well-known-security-a2a-dataset-2027)
 - **2027 B2B AI SaaS Trust Center & Status API Readiness Audit (n=150 · Study #17)**: [Full Canonical Report](https://useaitools.me/blog/b2b-ai-saas-trust-center-status-page-readiness-2027/) · [Open Findings Gist](https://gist.github.com/xiaomo945/ee941c7c5099548a8be3b9ae9fe9be8c)
+
+- **Study #19 (`n=200` B2B AI SaaS DNS DMARC/SPF/BIMI/MX Email Auth Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/18f13425db223d0ef8924cd3136c7327)
