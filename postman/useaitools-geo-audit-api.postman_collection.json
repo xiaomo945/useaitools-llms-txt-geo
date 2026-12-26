@@ -7,6 +7,28 @@
   },
   "item": [
     {
+      "name": "GET OpenAPI Specification (/openapi.json)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.useaitools.me/openapi.json?utm_source=postman",
+          "host": [
+            "api.useaitools.me"
+          ],
+          "path": [
+            "openapi.json"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "postman"
+            }
+          ]
+        }
+      }
+    },
+    {
       "name": "GET MCP Discovery (/.well-known/mcp.json)",
       "request": {
         "method": "GET",
