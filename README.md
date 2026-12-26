@@ -33,3 +33,4 @@ GPL-2.0-or-later
 - **2027 B2B AI SaaS Trust Center & Status API Readiness Audit (n=150 · Study #17)**: [Full Canonical Report](https://useaitools.me/blog/b2b-ai-saas-trust-center-status-page-readiness-2027/) · [Open Findings Gist](https://gist.github.com/xiaomo945/ee941c7c5099548a8be3b9ae9fe9be8c)
 
 - **Study #19 (`n=200` B2B AI SaaS DNS DMARC/SPF/BIMI/MX Email Auth Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/18f13425db223d0ef8924cd3136c7327)
+- **Live Study #19 Canonical Report (n=200 B2B AI SaaS DMARC/SPF/BIMI/MX Audit)**: [Read Full Report](https://useaitools.me/blog/b2b-ai-saas-dmarc-spf-bimi-spoofing-audit-2027/)
