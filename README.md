@@ -39,3 +39,4 @@ GPL-2.0-or-later
 
 - **Study #23 (2027 n=200 B2B AI SaaS Sitemap, RSS & JSON-LD Entity Graph Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/61bed081a50f9f363e05f23bcdc3a503)
 - **Study #25 (2027 B2B AI SaaS DNS CAA, DNSSEC & IPv6 Readiness Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/3bc8a44a0db5b1059b1e543e3501bf18)
+- **Live Study #23 Canonical Report (2027 n=200 Sitemap, RSS & JSON-LD Entity Graph Audit)**: [Read Full Canonical Report](https://useaitools.me/blog/b2b-ai-saas-sitemap-rss-jsonld-entity-audit-2027/)
