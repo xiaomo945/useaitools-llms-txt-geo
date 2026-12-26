@@ -26,3 +26,5 @@ GPL-2.0-or-later
 ## 2027 Q1 AI Startup GEO Readiness Benchmark (n=200 Deduplicated AI SaaS)
 - **Full Interactive Report (UseAITools.me)**: [https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/](https://useaitools.me/blog/2027-q1-ai-startup-geo-readiness-benchmark/?utm_source=github&utm_medium=readme&utm_campaign=reportA_geo200)
 - **Open Benchmark Markdown & SVG (GitHub Gist)**: [https://gist.github.com/xiaomo945/fc38f9e5af5e8e0d3aafe925c2c9c8ce](https://gist.github.com/xiaomo945/fc38f9e5af5e8e0d3aafe925c2c9c8ce)
+
+- **Study #17 (`n=150` B2B AI SaaS Trust Center & Status API Empirical Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/ee941c7c5099548a8be3b9ae9fe9be8c)
