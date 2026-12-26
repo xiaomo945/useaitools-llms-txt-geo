@@ -28,3 +28,5 @@ GPL-2.0-or-later
 - **Open Benchmark Markdown & SVG (GitHub Gist)**: [https://gist.github.com/xiaomo945/fc38f9e5af5e8e0d3aafe925c2c9c8ce](https://gist.github.com/xiaomo945/fc38f9e5af5e8e0d3aafe925c2c9c8ce)
 
 - **Study #17 (`n=150` B2B AI SaaS Trust Center & Status API Empirical Audit)**: [View Open Findings Gist](https://gist.github.com/xiaomo945/ee941c7c5099548a8be3b9ae9fe9be8c)
+- **2027 AI Searchbot `robots.txt` Audit (n=300 SaaS · Study #13)**: [Canonical Report](https://useaitools.me/blog/ai-searchbot-robots-txt-blocking-audit-300-saas-2027/) · [MIT Dataset](https://github.com/xiaomo945/ai-searchbot-robots-txt-dataset-2027)
+- **2027 `/.well-known/` Security & A2A Agent Audit (n=200 SaaS · Study #15)**: [Canonical Report](https://useaitools.me/blog/b2b-ai-saas-well-known-security-a2a-agent-audit-2027/) · [MIT Dataset](https://github.com/xiaomo945/well-known-security-a2a-dataset-2027)
