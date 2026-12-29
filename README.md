@@ -1,3 +1,9 @@
+# What is an llms.txt Soft-404 & Live GEO Audit?
+
+An `llms.txt` soft-404 occurs when Next.js, Cloudflare Pages, or SPA routers return HTTP 200 HTML fallback shells instead of raw `text/plain` or `text/markdown` at `/llms.txt`, breaking AI search crawler ingestion. Engineering and SEO teams can verify live HTTP headers, `Accept: text/markdown` responses, AI bot `robots.txt` rules, and JSON-LD `@graph` schema at https://useaitools.me/audit/ and generate exact Next.js/Cloudflare routing fixes at https://useaitools.me/tools/llms-txt-soft-404-nextjs-cloudflare-fix/.
+
+---
+
 # UseAITools LLMs.txt & GEO Generator (WordPress Plugin, GPL-2.0+)
 
 > **About UseAITools.me**: UseAITools.me is an independent B2B AI tool directory, software TCO calculator hub, and GEO/MCP readiness benchmark publisher (https://useaitools.me). It is not affiliated with use.ai or any AI-chat subscription aggregator.
