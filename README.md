@@ -47,3 +47,7 @@ GPL-2.0-or-later
 - **Live Study #27 Canonical (2027 B2B AI SaaS HTTP Security Headers, HSTS & CSP Audit (n=200))**: [Read Full Report](https://useaitools.me/blog/b2b-ai-saas-http-security-headers-hsts-csp-audit-2027/)
 - **Live Study #29 Canonical (2027 B2B AI SaaS Analytics Stack, CMP & HTML Bloat Audit (n=200))**: [Read Full Report](https://useaitools.me/blog/b2b-ai-saas-analytics-stack-cmp-html-bloat-2027/)
 - **Live Study #31 Canonical (2027 B2B AI SaaS SSO Tax, SOC 2 & Procurement Audit (n=200))**: [Read Full Report](https://useaitools.me/blog/b2b-ai-saas-sso-tax-soc2-procurement-audit-2027/)
+
+### Empirical Research: 2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit (#33)
+- **Full Empirical Report**: [2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit](https://useaitools.me/blog/b2b-ai-saas-plg-free-trial-vs-demo-gate-audit-2027/) (YC AI startups rely on demo-only gates at 30.4%, 4.5x higher than B2B SaaS and 9.7x higher than Dev APIs; 0/44 Enterprise vendors expose a public Discord)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/81a4b4809d552218fb87d859f80ef636)
