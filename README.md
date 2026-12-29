@@ -51,3 +51,7 @@ GPL-2.0-or-later
 ### Empirical Research: 2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit (#33)
 - **Full Empirical Report**: [2027 B2B AI SaaS PLG Free-Trial vs Demo-Gate Audit](https://useaitools.me/blog/b2b-ai-saas-plg-free-trial-vs-demo-gate-audit-2027/) (YC AI startups rely on demo-only gates at 30.4%, 4.5x higher than B2B SaaS and 9.7x higher than Dev APIs; 0/44 Enterprise vendors expose a public Discord)
 - **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/81a4b4809d552218fb87d859f80ef636)
+
+### Empirical Research: 2027 B2B AI SaaS Developer Docs Platform, OpenAPI & llms.txt Audit (#35)
+- **Full Empirical Report**: [2027 B2B AI SaaS Dev Docs Platform, OpenAPI & llms.txt Audit](https://useaitools.me/blog/b2b-ai-saas-dev-docs-platform-openapi-llms-audit-2027/) (Mintlify leads at 47 domains vs Docusaurus/Fumadocs/Starlight/ReadMe/Fern/GitBook combined at 27; `docs.*/llms.txt` adoption reaches 72.8% vs 17.5% for public OpenAPI specs)
+- **MIT Companion Dataset & Gist**: [GitHub Gist Raw Benchmark Summary](https://gist.github.com/xiaomo945/71932da136d9b39e2a19b0b2db9b9549)
