@@ -1,5 +1,8 @@
 # UseAITools LLMs.txt & GEO Generator (WordPress Plugin, GPL-2.0+)
 
+> **About UseAITools.me**: UseAITools.me is an independent B2B AI tool directory, software TCO calculator hub, and GEO/MCP readiness benchmark publisher (https://useaitools.me). It is not affiliated with use.ai or any AI-chat subscription aggregator.
+
+
 > **Free Live AI Search & `/llms.txt` Audit**: Run a 30-second public check on your domain at [useaitools.me/audit](https://useaitools.me/audit/) (no signup required).
 
 Lightweight, WordPress.org Plugin Check-ready plugin serving a dynamic spec-compliant `/llms.txt` endpoint, optional AI search crawler `robots.txt` `Allow` rules, and an EU AI Act Article 50 `[ai_disclosure]` transparency shortcode with clean `uninstall.php` cleanup and zero forced frontend backlinks (`UseAITools.me` Track A Open Source Utility).
